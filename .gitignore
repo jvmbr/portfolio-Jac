@@ -1,0 +1,24 @@
+# Negar por padrão, permitir somente documentação e mídia revisada.
+# Não é controle de acesso: commits forçados, arquivos rastreados e uploads via web contornam o ignore.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/SECURITY.md
+!/PRIVACY.md
+!/PUBLICATION.md
+!/CASE-TEMPLATE.md
+!/projects/
+!/projects/*/
+!/projects/*/README.md
+!/projects/*/*.md
+!/projects/*/media/
+!/projects/*/media/*.png
+!/projects/*/media/*.jpg
+!/projects/*/media/*.jpeg
+!/projects/*/media/*.webp
+!/projects/*/media/*.pdf
+# Nunca incluir documentos privados ou configurações identificáveis.
+.env*
+*.private.md
+.DS_Store
