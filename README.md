@@ -6,6 +6,12 @@ Projetos autorais e experiências de aprendizagem que transformam conceitos téc
 
 [Agile Pink — artigos e conteúdos](https://agilepink.com/)
 
+## Case em destaque — Agile Pink: do artigo à experiência interativa
+
+O blog evoluiu de uma experiência centrada em artigos para uma jornada de aprendizagem que também inclui laboratórios visuais e interativos. A incorporação da IA como tema editorial motivou a criação de experiências nas quais o leitor pode observar fluxos, explorar cenários e compreender decisões.
+
+[Leia o estudo de caso da evolução do Agile Pink](projects/agile-pink-labs/README.md)
+
 ## Laboratórios interativos de IA e tecnologia
 
 As demonstrações abaixo são públicas e podem ser abertas diretamente no navegador. Não é necessário baixar aplicativos nem fornecer credenciais para experimentar os exemplos didáticos.
