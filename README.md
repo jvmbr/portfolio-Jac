@@ -6,6 +6,14 @@ Projetos autorais e experiências de aprendizagem que transformam conceitos téc
 
 [Agile Pink — artigos e conteúdos](https://agilepink.com/)
 
+## Certificações e formação em IA
+
+**Microsoft Certified: Azure AI Fundamentals** — outubro de 2026.
+
+**4 certificados de cursos · 25 horas de formação complementar** pela Escola Virtual — Fundação Bradesco, com Microsoft.
+
+[Ver galeria de certificações e comprovantes](projects/credenciais-ia/README.md)
+
 ## Case em destaque — Agile Pink: do artigo à experiência interativa
 
 O blog evoluiu de uma experiência centrada em artigos para uma jornada de aprendizagem que também inclui laboratórios visuais e interativos. A incorporação da IA como tema editorial motivou a criação de experiências nas quais o leitor pode observar fluxos, explorar cenários e compreender decisões.
